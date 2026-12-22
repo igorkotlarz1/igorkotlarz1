@@ -74,44 +74,44 @@ Paper target: IEEE IGARSS 2027.
 <tr>
 <td width="50%" valign="top">
 
-### ☀️ SolarSight
-**Solar PV production forecasting, hackathon-built** at ETHSilesia 2026 (Tauron AI Challenge). I built the Flask backend, the weather-API orchestration and a *what-if* simulation endpoint.
+### 🐷 Skarbonka
+**Local-first app for settling household expenses.** Import a bank CSV, let rules and ML categorise the spending, untick what's personal, and get a PDF + Excel settlement in a Gmail draft. No transaction ever reaches a cloud AI.
 
-`Python` `Flask` `Forecasting` `REST`
+`FastAPI` `PostgreSQL` `scikit-learn` `React`
 
-[→ Kodies-Dev/Solar-Sight](https://github.com/Kodies-Dev/Solar-Sight)
+[→ igorkotlarz1/skarbonka](https://github.com/igorkotlarz1/skarbonka)
 
 </td>
 <td width="50%" valign="top">
 
-### ✋ Gesture LED Control
-**Lights that follow your hand.** A webcam and MediaPipe track 21 hand landmarks, a gesture state machine turns pinches and raised fingers into brightness and RGB colour, and MQTT carries the result to an ESP32 driving the LEDs.
+### ☕ Quadernote
+**My notebook for learning Italian.** Words typed in class are saved offline, a dictionary built from open data and then the Claude API fill the gaps, and FSRS spaced repetition picks what to review.
 
-`Computer Vision` `MediaPipe` `MQTT` `ESP32`
+`React` `TypeScript` `FastAPI` `PostgreSQL` `Claude API`
 
-[→ igorkotlarz1/gesture-led-control](https://github.com/igorkotlarz1/gesture-led-control)
+[→ igorkotlarz1/quadernote](https://github.com/igorkotlarz1/quadernote)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📦 Olist Review Risk
-**Spotting 1–3★ reviews before they are written.** 91k Brazilian e-commerce orders run through a PostgreSQL feature view, then an XGBoost + Optuna model with a Streamlit SHAP dashboard. A leakage audit cut a flattering F1 of 0.46 down to an honest score, then time-aware seller-reputation features won part of it back.
+### 💧 Waternet Graph ETL
+**From a water network file to a graph you can trust.** EPANET data is checked by 16 dbt rules in PostGIS, a quality gate stops broken objects, and only clean data reaches Neo4j. A seeded error injector measures the rules. Course project.
 
-`Python` `PostgreSQL` `XGBoost` `SHAP`
+`Python` `PostGIS` `dbt` `Neo4j`
 
-[→ igorkotlarz1/olist-bad-review-risk](https://github.com/igorkotlarz1/olist-bad-review-risk)
+[→ igorkotlarz1/waternet-graph-etl](https://github.com/igorkotlarz1/waternet-graph-etl)
 
 </td>
 <td width="50%" valign="top">
 
-### 🐷 Skarbonka
-**Local-first AI for settling household expenses.** Import a bank CSV, and rules, ML and a local LLM categorise the spending, then turn it into a settlement report. No transaction ever reaches a cloud AI.
+### ☀️ SolarSight
+**Solar PV production forecasting, hackathon-built** at ETHSilesia 2026 (Tauron AI Challenge). I built the Flask backend, the weather-API orchestration and a *what-if* simulation endpoint.
 
-`FastAPI` `PostgreSQL + pgvector` `Ollama` `React`
+`Python` `Flask` `Forecasting` `REST`
 
-[→ igorkotlarz1/skarbonka](https://github.com/igorkotlarz1/skarbonka)
+[→ Kodies-Dev/Solar-Sight](https://github.com/Kodies-Dev/Solar-Sight)
 
 </td>
 </tr>
