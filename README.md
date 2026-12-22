@@ -13,7 +13,7 @@
 ```text
 $ whoami
 igor — CS engineering student @ Silesian University of Technology (Politechnika Śląska)
-       I teach models trained on one sensor to see through another.
+       I squeeze Earth-observation models until they fit on a satellite.
 
 $ cat mission.log
 [ NOW  ] final semester · engineering thesis: foundation models compressed for on-board satellite hardware
@@ -28,21 +28,21 @@ $ cat mission.log
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/mission-light.svg">
-  <img alt="Pipeline: foundation model → compression → INT8 model → Vitis AI → KP Labs Leopard" src="./assets/mission-dark.svg" width="100%">
+  <img alt="Pipeline: foundation model → compression → INT8 model → Vitis AI → AMD Versal AI Edge" src="./assets/mission-dark.svg" width="100%">
 </picture>
 
-**Foundation Models in Orbit: Quantization, Pruning and Knowledge Distillation for FPGA-Based Space Hardware** *(working title)*
+**Foundation Models in Orbit: Hardware-Aware Knowledge Distillation and Quantization for FPGA-Based Satellite Computers** *(working title)*
 
-Geospatial foundation models like **TerraMind** and **Prithvi-EO-2.0** are trained on the ground with hundreds of millions of parameters. Satellites have watts and an FPGA. My thesis compresses both models and runs them on the **KP Labs Leopard**, a space-grade computer built on a Zynq UltraScale+ with a Vitis AI DPU, for flood segmentation on Sen1Floods11:
+Geospatial foundation models like **Prithvi-EO-2.0** and **TerraMind** are trained on the ground. A satellite has a tight power and memory budget. My thesis compresses their tiny variants, **Prithvi-EO-2.0-tiny** and **TerraMind-1.0-tiny**, for wildfire **burn scar segmentation** on HLS Burn Scars, and compares full precision on a PC with INT8 on **AMD Versal AI Edge**. The work is in progress, so there are no results yet.
 
-| Method | Idea |
+| Step | Idea |
 |---|---|
+| **Full-precision baseline** | train and measure both models on a PC |
 | **Post-training quantization** | convert the trained model to INT8 with a small calibration set |
-| **Quantization-aware training** | fine-tune with simulated INT8 so the model adapts to it |
-| **Pruning** | remove the weights, channels and heads that contribute least |
-| **Knowledge distillation** | train a small student to reproduce the large teacher |
+| **Knowledge distillation** *(planned)* | train a small student to reproduce a large teacher |
+| **On-board benchmark** | burn scar IoU, size, latency, throughput, memory, power and the NPU vs CPU split |
 
-Each variant is measured for water IoU, size, latency, memory and power on the same Leopard unit. Target: IEEE IGARSS 2027.
+Paper target: IEEE IGARSS 2027.
 
 [→ igorkotlarz1/fm-4-eo-thesis](https://github.com/igorkotlarz1/fm-4-eo-thesis)
 
