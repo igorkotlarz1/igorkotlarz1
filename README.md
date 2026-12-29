@@ -44,7 +44,7 @@ Geospatial foundation models like **Prithvi-EO-2.0** and **TerraMind** are train
 
 Paper target: IEEE IGARSS 2027.
 
-[→ igorkotlarz1/fm-4-eo-thesis](https://github.com/igorkotlarz1/fm-4-eo-thesis)
+The code repository is private while the thesis is in progress.
 
 ## 🚀 Flight log
 
@@ -57,7 +57,7 @@ Paper target: IEEE IGARSS 2027.
 
 `Python` `Computer Vision` `Raspberry Pi` `FPGA`
 
-[→ Kodies-Dev/Fieldeye](https://github.com/Kodies-Dev/Fieldeye)
+[→ Fieldeye-Dev/fieldeye_models_prototype](https://github.com/Fieldeye-Dev/fieldeye_models_prototype) · AI software, team repo
 
 </td>
 <td width="50%" valign="top">
@@ -111,7 +111,7 @@ Paper target: IEEE IGARSS 2027.
 
 `Python` `Flask` `Forecasting` `REST`
 
-[→ Kodies-Dev/Solar-Sight](https://github.com/Kodies-Dev/Solar-Sight)
+[→ Fieldeye-Dev/Solar-Sight](https://github.com/Fieldeye-Dev/Solar-Sight)
 
 </td>
 </tr>
@@ -133,7 +133,7 @@ Paper target: IEEE IGARSS 2027.
 
 `x64 ASM` `SSE` `C++` `C#`
 
-[→ igorkotlarz1/Sobel-edge-detection](https://github.com/igorkotlarz1/Sobel-edge-detection)
+[→ igorkotlarz1/sobel-edge-detection](https://github.com/igorkotlarz1/sobel-edge-detection)
 
 </td>
 </tr>
